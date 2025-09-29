@@ -1,0 +1,19 @@
+.Cart-items{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 5%;
+    /* align-items: center; */
+}
+/* .Navbar{
+    background-color: darkcyan;
+} */
+.nav-container{
+    background-color: rgb(252, 240, 162);
+    border: 2px solid;
+    border-radius: 10px;
+}
+
+#root{
+    background-color: rgb(252, 252, 201);
+}
